@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move package &apos;persona&apos; to &apos;Objetos2/src&apos;&#x0D;&#x0A;- Original project: &apos;Objetos1&apos;&#x0D;&#x0A;- Destination element: &apos;Objetos2/src&apos;&#x0D;&#x0A;- Original element: &apos;Objetos1/src/persona&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move package" destination="=Objetos2/src" element1="/src&lt;persona" flags="589830" fragments="1" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.movePackages" stamp="1761813737824" version="1.0"/>
+</session>
